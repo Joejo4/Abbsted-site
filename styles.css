@@ -201,7 +201,7 @@ header {
 .mobile {
   display: none;
 }
-@media (min-width: 480px) and (max-width: 768px) {
+@media (width >= 300px) and (max-width: 768px) {
   header {
     display: none;
   }
